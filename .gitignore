@@ -1,0 +1,21 @@
+# NetBeans Specific
+build/
+dist/
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+
+# Java Specific
+*.class
+out/
+
+# SafePass Specific
+passwords_history.dat
+
+# IDE / System
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
